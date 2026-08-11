@@ -1,0 +1,11 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/nasip-et-kebap", "destination": "/" },
+    { "source": "/avantaj-ofis", "destination": "/" },
+    { "source": "/tugrul-kuyumculuk", "destination": "/" },
+    { "source": "/ilgin-yapi-kapi-market", "destination": "/" },
+    { "source": "/fizyoterapist-mehmet-yasar", "destination": "/" }
+  ]
+}

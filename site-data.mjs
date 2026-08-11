@@ -1,0 +1,130 @@
+export const brands = {
+  "nasip-et-kebap": {
+    name: "Nasip Et Kebap",
+    monogram: "NEK",
+    sector: "Kebap • Pide • Dünya Mutfağı",
+    eyebrow: "Kadırga’da ateşin ve ustalığın sofrası",
+    hero: "İyi et, doğru ateş, unutulmayan sofra.",
+    sub: "Usta işi kebaplardan taş fırın pidelere; kalabalık sofraları İstanbul’un merkezinde gerçek lezzetle buluşturuyoruz.",
+    phone: "0542 576 41 41",
+    phoneHref: "tel:+905425764141",
+    whatsapp: "https://wa.me/905425764141",
+    address: "Kadırga Limanı Cd. No:37, Fatih / İstanbul",
+    rating: "4.8",
+    reviews: "3.769 Google yorumu",
+    proof: ["Günlük hazırlık", "Usta ocakbaşı", "Aile ve grup sofraları"],
+    services: [
+      { n: "01", title: "Ocakbaşı", text: "Etin karakterini koruyan doğru dinlendirme, yüksek ateş ve usta dokunuş." },
+      { n: "02", title: "Taş Fırın", text: "Lahmacun, pide ve sıcak başlangıçlar; siparişle birlikte taze hazırlanır." },
+      { n: "03", title: "Kalabalık Sofralar", text: "Aile, ekip ve misafir grupları için hızlı rezervasyon ve masa planı." }
+    ],
+    storyTitle: "Menü değil, güven veren bir sofra anlatısı.",
+    story: "Yeni sayfa; Google’daki güçlü itibarı, usta hikâyesini ve menünün seçici özetini tek akışta göstermeli. Ziyaretçinin yapacağı iş bellidir: menüyü gör, yol tarifi al veya WhatsApp’tan masa sor.",
+    accent: "#D8733A", bg: "#0B0A08", surface: "#17130F", ink: "#F7EBDD", muted: "#C5B5A4",
+    image: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=84",
+    image2: "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1200&q=82"
+  },
+  "avantaj-ofis": {
+    name: "Avantaj Ofis",
+    monogram: "AO",
+    sector: "Ofis ve Büro Mobilyaları",
+    eyebrow: "Çalışma alanını verime dönüştür",
+    hero: "Ofisiniz, işiniz kadar iyi çalışsın.",
+    sub: "Ergonomik çalışma koltukları, yönetici grupları ve anahtar teslim ofis çözümleriyle doğru alanı birlikte kuruyoruz.",
+    phone: "0850 441 9899",
+    phoneHref: "tel:+908504419899",
+    whatsapp: "",
+    address: "Uygur Cd. No:24, Bayrampaşa / İstanbul",
+    rating: "4.9",
+    reviews: "1.119 Google yorumu",
+    proof: ["Proje danışmanlığı", "Kurulum desteği", "Kurumsal ürün seçkisi"],
+    services: [
+      { n: "01", title: "Çalışma Sistemleri", text: "Ekip büyüklüğüne ve akışa göre modüler masa, depolama ve seperasyon çözümleri." },
+      { n: "02", title: "Ergonomi", text: "Uzun çalışma saatlerinde konforu koruyan koltuk ve doğru oturum danışmanlığı." },
+      { n: "03", title: "Proje & Kurulum", text: "Ölçü, yerleşim, ürün seçimi ve teslimatı tek muhatapla yöneten süreç." }
+    ],
+    storyTitle: "Ürün kataloğundan önce doğru ofis fikri.",
+    story: "Yeni site yalnızca mobilya göstermemeli; yöneticinin alan, bütçe ve ekip ihtiyacını hızla eşleştirmeli. Ürün aileleri filtrelenmeli, kurumsal proje örnekleri güven vermeli ve her kategori doğrudan teklif talebine bağlanmalı.",
+    accent: "#F0B429", bg: "#111827", surface: "#1B2536", ink: "#F8FAFC", muted: "#B8C2D4",
+    image: "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1800&q=84",
+    image2: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=82"
+  },
+  "tugrul-kuyumculuk": {
+    name: "Tuğrul Kuyumculuk",
+    monogram: "TK",
+    sector: "22 Ayar Altın Bilezik • 30 Yıllık Güven",
+    eyebrow: "Ustalığın değere dönüştüğü yer",
+    hero: "Her nesle kalan bir zarafet.",
+    sub: "22 ayar bilezikte seçkin işçilik, güvenli alışveriş ve size eşlik eden uzmanlık. Koleksiyonları sade, sakin ve değer odaklı keşfedin.",
+    phone: "0534 343 34 34",
+    phoneHref: "tel:+905343433434",
+    whatsapp: "https://wa.me/905343433434",
+    address: "Fevzipaşa Cd. No:61, Fatih / İstanbul",
+    rating: "4.6",
+    reviews: "88 Google yorumu",
+    proof: ["30 yıllık güven", "22 ayar uzmanlığı", "Katalog ve mağaza desteği"],
+    services: [
+      { n: "01", title: "22 Ayar Bilezik", text: "Klasikten moderne uzanan, işçiliği ve gram bilgisi açık seçkin koleksiyonlar." },
+      { n: "02", title: "Özel Gün Seçkisi", text: "Düğün, nişan ve hediye için bütçeye göre sakin, güvenli ürün danışmanlığı." },
+      { n: "03", title: "Mağaza Görüşmesi", text: "Beğendiğiniz modeli ayırtın; gram, stok ve teslim bilgisini WhatsApp’tan alın." }
+    ],
+    storyTitle: "Eski vitrinden dijital mücevher deneyimine.",
+    story: "Mevcut sitenin yaşı ve mobil/dönüşüm eksikleri markanın 30 yıllık güvenini yansıtmıyor. Yeni deneyim; büyük ürün görselleri, açık kategori yapısı, gram ve işçilik bilgisini sakince sunmalı; mağaza görüşmesini tek dokunuşa indirmeli.",
+    accent: "#D8B768", bg: "#0D1B16", surface: "#172A22", ink: "#F7F1E4", muted: "#BFCABD",
+    image: "https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=1800&q=84",
+    image2: "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1200&q=82"
+  },
+  "ilgin-yapi-kapi-market": {
+    name: "İlgin Yapı & Kapı Market",
+    monogram: "İY",
+    sector: "Oda Kapısı • Ücretsiz Keşif • Anahtar Teslim",
+    eyebrow: "Evin karakteri kapıda başlar",
+    hero: "Doğru kapı, doğru ölçü, temiz teslim.",
+    sub: "Model seçiminden ücretsiz keşfe ve montaja kadar tek ekip. Evinize uygun kapıyı görerek, ölçerek ve net bir süreçle seçin.",
+    phone: "0539 653 39 24",
+    phoneHref: "tel:+905396533924",
+    whatsapp: "https://wa.me/905396533924",
+    address: "Acısu Cd. No:82, Sultanbeyli / İstanbul",
+    rating: "4.9",
+    reviews: "786 Google yorumu",
+    proof: ["Ücretsiz keşif", "Anahtar teslim montaj", "Memnuniyet odaklı süreç"],
+    services: [
+      { n: "01", title: "Model Seçimi", text: "Renk, yüzey ve kasa alternatiflerini evinizin stiline göre karşılaştırın." },
+      { n: "02", title: "Yerinde Keşif", text: "Ölçü ve teknik koşullar ücretsiz incelensin; sürpriz maliyet oluşmasın." },
+      { n: "03", title: "Temiz Montaj", text: "Planlı teslim, düzenli uygulama ve montaj sonrası açık destek akışı." }
+    ],
+    storyTitle: "858 gönderilik güveni tek satış yolunda toplamak.",
+    story: "Instagram güçlü; fakat müşteri model, ölçü ve montaj sürecini dağınık içeriklerde arıyor. Yeni site koleksiyonları oda tipine göre ayırmalı, ücretsiz keşfi öne çıkarmalı ve her modelden WhatsApp teklifine geçiş sağlamalı.",
+    accent: "#C77D4A", bg: "#10292D", surface: "#18383C", ink: "#F3EEE6", muted: "#BCCBCB",
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=84",
+    image2: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=82"
+  },
+  "fizyoterapist-mehmet-yasar": {
+    name: "Uzm. Fzt. Mehmet Yaşar",
+    monogram: "MY",
+    sector: "Fizyoterapi • Hareket • Kişiye Özel Yaklaşım",
+    eyebrow: "Daha rahat hareket için anlaşılır bir yol",
+    hero: "Hareketinizi birlikte yeniden kuralım.",
+    sub: "İlk değerlendirmeden kişiye özel egzersiz planına kadar; sade açıklama, ölçülebilir ilerleme ve güvenli takip.",
+    phone: "0546 560 58 32",
+    phoneHref: "tel:+905465605832",
+    whatsapp: "https://wa.me/905465605832",
+    address: "Yenibayır Sok. No:16/A, Arnavutköy / İstanbul",
+    rating: "5.0",
+    reviews: "50 Google yorumu",
+    proof: ["Kişiye özel değerlendirme", "Anlaşılır egzersiz planı", "İlerleme takibi"],
+    services: [
+      { n: "01", title: "İlk Değerlendirme", text: "Şikâyet, hareket kapasitesi ve günlük yaşam hedefleri birlikte ele alınır." },
+      { n: "02", title: "Kişisel Program", text: "Uygun görülen egzersiz ve takip adımları kişiye göre planlanır." },
+      { n: "03", title: "Süreç Takibi", text: "İlerleme düzenli değerlendirilir; program ihtiyaçlara göre güncellenir." }
+    ],
+    storyTitle: "Sağlıkta güven, abartılı vaat değil açıklıkla kurulur.",
+    story: "Yeni site; uzmanlık alanlarını anlaşılır dille sunmalı, kesin sonuç vaadinden kaçınmalı ve ilk görüşmenin nasıl ilerlediğini açıklamalı. Mobilde erişilebilir telefon/WhatsApp, konum ve randevu akışı ziyaretçinin tereddüdünü azaltmalı.",
+    accent: "#55B7A9", bg: "#0E3455", surface: "#164566", ink: "#F5FAFC", muted: "#C2D7E2",
+    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1800&q=84",
+    image2: "https://images.unsplash.com/photo-1559757175-0eb30cd8c063?auto=format&fit=crop&w=1200&q=82",
+    healthNote: "Bu taslak bilgilendirme amaçlıdır; tanı, tedavi veya sonuç garantisi içermez."
+  }
+};
+
+export const brandOrder = Object.keys(brands);
